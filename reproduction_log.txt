@@ -1,0 +1,53 @@
+Reproduction log: exploratory pipeline in a clean environment
+Date (UTC): 2026-12-06 10:32
+Environment: python3.13 -m venv .venv && .venv/bin/pip install -r requirements-lock.txt
+Python: Python 3.13.18
+SHA-256 of requirements-lock.txt: cf84a230efacd2ffbfd976feedba375143cc53cecde26e89a60379904761c1be
+
+Installed packages (pip freeze):
+cloudpickle==3.1.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+iniconfig==2.3.0
+joblib==1.6.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.30.0
+numpy==2.5.3
+packaging==26.3
+pandas==3.0.5
+pillow==13.0.0
+pluggy==1.6.0
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+scikit-learn==1.9.1
+scipy==1.18.1
+six==1.17.0
+threadpoolctl==3.7.0
+
+$ python -m pytest tests
+..........                                                               [100%]
+10 passed in 0.96s
+
+$ python make_tables.py cache results OUT
+
+Rebuilt tables compared with results/tables (archive) and with the manuscript source:
+supp/tabS_adapt.tex          archive:same manuscript:same sha256:20004fc4850ad09c
+supp/tabS_benchfull.tex      archive:same manuscript:same sha256:73ac5dc92d5b6544
+supp/tabS_benchhyp.tex       archive:same manuscript:same sha256:49491d76ea240854
+supp/tabS_delay.tex          archive:same manuscript:same sha256:b6291f91cfda266f
+supp/tabS_event.tex          archive:same manuscript:same sha256:059d0e6dbcc27dc7
+supp/tabS_outbreak.tex       archive:same manuscript:same sha256:a110ed6c2090c36e
+supp/tabS_rfgrid.tex         archive:same manuscript:same sha256:4defc727a1a2e808
+supp/tabS_sevep.tex          archive:same manuscript:same sha256:f88242662979bd4c
+supp/tabS_sevss.tex          archive:same manuscript:same sha256:c692020478430b7e
+supp/tabS_strata.tex         archive:same manuscript:same sha256:2e8c199b7d6c86f6
+supp/tabS_valueci.tex        archive:same manuscript:same sha256:bf2c90673487cf0c
+supp/tabS_windrel.tex        archive:same manuscript:same sha256:96e33f5f34bd88a0
+tab_bench.tex                archive:same manuscript:same sha256:b0c838e202c3779c
+tab_severe_models.tex        archive:same manuscript:same sha256:e7b53a7d48c0b308
+tab_taf_forward.tex          archive:same manuscript:same sha256:6bcdb0daeb991da8
+15 tables rebuilt; 0 differ from the archive or the manuscript

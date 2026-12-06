@@ -26,7 +26,7 @@ The built-in archive tools of Windows and macOS cannot open AES-256 7z files.
 | `*.py` | The 51 scripts of the main analysis, including the twelve files frozen before the 2025-2026 holdout |
 | `PROTOCOL_*` | Holdout protocol, its three amendments and the SHA-256 digests of the frozen files |
 | `results/`, `legacy_results/`, `taf_harvest/` | Text outputs (JSON, CSV) from which the tables are built, and the archived TAFs |
-| `exploratory/` | Independent reimplementation used in Sections 4.11 and 4.12 and Supplementary Section S14, with its tests (`tests/`), lockfile (`requirements-lock.txt`), tables, figures, cached results and forecasts |
+| `exploratory/` | Independent reimplementation used for the exploratory analyses of the paper (common-target benchmarks, regional outbreaks, operational extensions) and Supplementary Section S14, with its tests (`tests/`), lockfile (`requirements-lock.txt`), tables, figures, cached results and forecasts |
 | `exploratory/prospective/` | Protocol of the prospective evaluation over 2027, its frozen models and their SHA-256 digests (`MANIFEST.sha256`) |
 
 ## Checking the exploratory folder
@@ -38,5 +38,7 @@ python3.13 -m venv .venv && .venv/bin/pip install -r requirements-lock.txt
 .venv/bin/python make_tables.py cache results /tmp/t  # rebuilds the exploratory tables byte for byte
 cd prospective && sha256sum -c MANIFEST.sha256         # frozen models of the 2027 protocol
 ```
+
+`reproduction_log.txt`, outside the archives, records one run of these commands in a clean environment built from the lockfile: the installed package versions, the ten passing tests and the comparison of the 15 rebuilt tables with those of the archive and of the manuscript (all identical).
 
 The large binary arrays of the original pipeline (processed observations, forecast arrays, fitted models) exceed the size limits of this repository; they are available to the editor and the reviewers on request and will be deposited with a DOI at acceptance. The raw METAR and TAF records are not redistributed; the queries and checksums that retrieve them are in the archive.
