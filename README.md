@@ -27,7 +27,7 @@ The built-in archive tools of Windows and macOS cannot open AES-256 7z files.
 | `PROTOCOL_*` | Holdout protocol, its three amendments and the SHA-256 digests of the frozen files |
 | `results/`, `legacy_results/`, `taf_harvest/` | Text outputs (JSON, CSV) from which the tables are built, and the archived TAFs |
 | `exploratory/` | Independent reimplementation used for the exploratory analyses of the paper (common-target benchmarks, regional outbreaks, operational extensions) and Supplementary Section S14, with its tests (`tests/`), lockfile (`requirements-lock.txt`), tables, figures, cached results and forecasts |
-| `exploratory/prospective/` | Protocol of the prospective evaluation over 2027, its frozen models and their SHA-256 digests (`MANIFEST.sha256`) |
+| `exploratory/prospective/` | Protocol of the prospective evaluation over 2027, its frozen models and their SHA-256 digests (`MANIFEST.sha256`); the same files are public on Zenodo, https://doi.org/10.5281/zenodo.24894705 |
 
 ## Checking the exploratory folder
 
